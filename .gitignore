@@ -34,3 +34,6 @@ reference/c/*.o
 **/*.rs.bk
 *.pdb
 
+/rust/aoc26/.direnv
+/rust/aoc26/inputs
+/rust/aoc26/src/prompts
