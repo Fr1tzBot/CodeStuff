@@ -1,0 +1,42 @@
+use std::error::Error;
+
+const INPUT: &str = include_str!("../../inputs/day00.txt");
+
+
+fn parse(input: &str) -> Result<(), Box<dyn Error>> {
+    Ok(())
+}
+
+fn part1(input: &str) -> () {
+}
+
+fn part2(input: &str) -> () {
+}
+
+fn main() -> Result<(), Box<dyn Error>>{
+    let input = parse(INPUT)?;
+    println!("Part 1: {}", part1(""));
+    println!("Part 2: {}", part2(""));
+    Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const EXAMPLE: &str = "";
+
+    #[test]
+    fn p1() -> Result<(), Box<dyn Error>> {
+        let input = parse(EXAMPLE)?;
+        assert_eq!(part1(""), ());
+        Ok(())
+    }
+
+    #[test]
+    fn p2() -> Result<(), Box<dyn Error>> {
+        let input = parse(EXAMPLE)?;
+        assert_eq!(part2(""), ());
+        Ok(())
+    }
+}
