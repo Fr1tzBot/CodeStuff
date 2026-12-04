@@ -36,4 +36,4 @@ reference/c/*.o
 
 /rust/aoc26/.direnv
 /rust/aoc26/inputs
-/rust/aoc26/src/prompts
+/rust/aoc26/prompts
